@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reforger Hungary Motorsport Team | iRacing Division</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigáció -->
+    <nav class="navbar">
+        <div class="logo">REFORGER <span>HUN</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Főoldal</a></li>
+            <li><a href="#about">Rólunk</a></li>
+            <li><a href="#stats">Statisztikák</a></li>
+            <li><a href="#drivers">Pilóták</a></li>
+            <li><a href="#contact">Kapcsolat</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hős szekció -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <span class="hero-subtitle">REFORGER HUNGARY MOTORSPORT TEAM</span>
+            <h1>OFFICIAL iRACING DIVISION</h1>
+            <p>A legmagasabb szintű magyar szimulátoros motorsport. Precizitás, telemetria és tiszta tempó az iRacing pályáin.</p>
+            <a href="#drivers" class="btn">Pilótafelállás</a>
+        </div>
+    </header>
+
+    <!-- Rólunk szekció -->
+    <section id="about" class="about">
+        <h2>A csapatról</h2>
+        <div class="about-content">
+            <p>A **Reforger Hungary Motorsport Team** iRacing divíziója a hivatalos bajnokságokra, endurance futamokra és a legkeményebb multi-class versenyekre fókuszál. Célunk a tiszta versenyzés, a folyamatos iRating növelés és a hazai sim racing élvonal erősítése. Minden futam mögött komoly setup-tesztelés és telemetria-elemzés áll.</p>
+        </div>
+    </section>
+
+    <!-- iRacing Statisztika Szekció -->
+    <section id="stats" class="stats-section">
+        <h2>Csapat Mutatók</h2>
+        <div class="stats-grid">
+            <div class="stat-card">
+                <h3>4500+</h3>
+                <p>Csapat Átlag iRating</p>
+            </div>
+            <div class="stat-card">
+                <h3>A / PRO</h3>
+                <p>Licenc Szint</p>
+            </div>
+            <div class="stat-card">
+                <h3>Endurance</h3>
+                <p>Fő Fókusz</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pilóták szekció -->
+    <section id="drivers" class="drivers">
+        <h2>iRacing Pilótáink</h2>
+        <div class="driver-grid">
+            <div class="driver-card">
+                <div class="driver-status">A LICENCE</div>
+                <div class="driver-img">🏎️</div>
+                <h3>Pilóta_Csaba</h3>
+                <p class="driver-sim">iRating: 4800 | GTE / GT3</p>
+            </div>
+            <div class="driver-card">
+                <div class="driver-status">A LICENCE</div>
+                <div class="driver-img">🏎️</div>
+                <h3>Pilóta_Bence</h3>
+                <p class="driver-sim">iRating: 4200 | Prototype / GTP</p>
+            </div>
+            <div class="driver-card">
+                <div class="driver-status">B LICENCE</div>
+                <div class="driver-img">🏎️</div>
+                <h3>Pilóta_Gábor</h3>
+                <p class="driver-sim">iRating: 3500 | Formula / Open-Wheel</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kapcsolat szekció -->
+    <section id="contact" class="contact">
+        <h2>Csatlakozás & Szponzoráció</h2>
+        <p>Megvan a tempód és a safety ratinged? Szeretnél egy profi csapat tagja lenni? Írj nekünk!</p>
+        <a href="mailto:info@reforgerhungary.hu" class="btn btn-alt">Jelentkezés a csapathoz</a>
+    </section>
+
+    <!-- Lábléc -->
+    <footer>
+        <p>&copy; 2026 Reforger Hungary Motorsport Team. Minden jog fenntartva. Az iRacing az iRacing.com Motorsport Simulations védjegye.</p>
+    </footer>
+
+</body>
+</html>
